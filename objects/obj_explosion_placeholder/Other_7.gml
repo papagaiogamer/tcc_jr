@@ -1,0 +1,1 @@
+instance_destroy(); // Destrói a instância da explosão assim que sua animação terminar

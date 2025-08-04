@@ -1,0 +1,1 @@
+can_deal_contact_damage = true; // Permite que o demônio cause dano de contato novamente	

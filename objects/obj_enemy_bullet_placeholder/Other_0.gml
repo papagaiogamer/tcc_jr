@@ -1,0 +1,1 @@
+instance_destroy(); // Destrói a bala se ela sair dos limites da room

@@ -1,0 +1,1 @@
+can_shoot = true; // Permite que o jogador atire novamente
